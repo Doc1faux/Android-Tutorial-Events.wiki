@@ -25,3 +25,7 @@
 4. Update the `onCreateView` method
 5. Update the `onActivityResult` method of the `MainActivity` class
 
+# Step 4: last improvements with orientation & locale
+1. Create a `values-fr` folder in the `res` folder, copy it the `strings.xml`file & translate all values in FR ;)
+2. Create a `layout-land` folder in the `res` folder, copy it the `activity_detail.xml` file & update it to obtain a horizontal `LinearLayout`
+3. Override the `onSaveInstanceState` method of the `DetailFragment` class & update the `onCreate` one
