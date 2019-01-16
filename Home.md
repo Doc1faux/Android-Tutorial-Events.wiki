@@ -9,14 +9,14 @@
 7. Finally, complete the `onCreate` & `reload` methods of the `MainActivity` class
 
 # Step 2: start a new activity to create an event
-1. Create a `menu_main.xml` menu file & complete it
-2. Override the `onCreateOptionsMenu` & `onOptionsItemSelected` methods of the `MainActivity`
+1. Create a `menu_main.xml` menu file & complete it in order to show a `+` item in the `MainActivity`. _(Note: use `ic_action_add` drawable)_
+2. Override the `onCreateOptionsMenu` & `onOptionsItemSelected` methods of the `MainActivity` to inflate the menu & launch the `CreateActivity` for result
 3. Declare the `CreateActivity` in the `AndroidManifest.xml` file
 4. Complete the `fragment_detail.xml` layout file to fit the example below
 ![](fragment_detail.png)
-5. Instead of typing in the date `EditText`, set its `editable` attribute to `false` & show a `DatePickerDialog` when clicking on it & when it is focused. Then, set the date `EditText` with the selected date
+5. Instead of typing in an `EditText` the date, set its `editable` attribute to `false` & show a `DatePickerDialog` when clicking on it & when it is focused. Then, set the date of `EditText` with the selected date
 6. Complete the `onCheckOptionsItemSelected` method of the `CreateActivity` class
-7. Finally, override the `onActivityResult` method of the `MainActivity`class
+7. Finally, override the `onActivityResult` method of the `MainActivity` class to add the newly created event & reload the adapter
 
 # Step 3: reuse the code (that's the magic) to edit an event
 1. Update the `onCreate` method of the `MainActivity` class
