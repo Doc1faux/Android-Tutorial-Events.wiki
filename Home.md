@@ -1,7 +1,6 @@
 # Step 1: retrieve the default events list & display it
 1. Add the Volley library to the `build.gradle` file of the app`folder`
-2. Complete the `reset` method of the `MainActivity` class
-3. Add Internet permission to the `AndroidManifest.xml` file
+2. Complete the `reset` method of the `MainActivity` class using the `Volley` library (see [documentation](https://developer.android.com/training/volley/simple))
 4. Replace the root `FrameLayout` with a `ListView` in the `activity_main.xml` layout file
 5. In the meanwhile, create a `row_main.xml` layout file & complete it to fit the example below
 ![](row_main.png)
